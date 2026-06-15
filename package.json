@@ -1,0 +1,15 @@
+{
+  "name": "oneprint-relay",
+  "version": "1.0.0",
+  "description": "OnePrint Teleport WebSocket Relay Server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
